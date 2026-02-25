@@ -1,0 +1,21 @@
+site_name: Introduction to Greenfoot & Java
+site_url: https://Darius-IX.github.io/intro-to-gf/
+
+theme:
+  name: material
+  features:
+    - navigation.expand
+    - navigation.sections
+    - navigation.tabs
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Java:
+      - While Loops: java/while-loops.md
+      - If Else: java/if-else.md
+  - Create Objects:
+      - Creating Objects: objects/creating-objects.md
+      - GUI: objects/gui.md
